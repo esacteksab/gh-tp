@@ -11,4 +11,4 @@ permissions:
 
 jobs:
   label-pr:
-    uses: esacteksab/.github/.github/workflows/labeler.yml@00540eca76db3d4f5de9084345d8afaf426025c0  # v0.89.2
+    uses: esacteksab/.github/.github/workflows/labeler.yml@5561e9b41b59cd29fa62429275d96e7a75cc69e4  # v0.89.4
