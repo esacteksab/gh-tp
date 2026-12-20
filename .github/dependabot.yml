@@ -14,8 +14,7 @@ updates:
       time: "17:00"
       timezone: "America/Chicago"
     labels:
-      - "dependencies"
-      - "dev"
+      - "dev-deps"
       - "python"
     cooldown:
       default-days: 7
@@ -50,8 +49,7 @@ updates:
       time: "17:00"
       timezone: "America/Chicago"
     labels:
-      - "dependencies"
-      - "dev"
+      - "dev-deps"
       - "javascript"
     cooldown:
       default-days: 7
@@ -69,8 +67,6 @@ updates:
       time: "17:00"
       timezone: "America/Chicago"
     labels:
-      - "dependencies"
-      - "dev"
       - "github_actions"
     cooldown:
       default-days: 7
@@ -87,8 +83,7 @@ updates:
       time: "17:00"
       timezone: "America/Chicago"
     labels:
-      - "dependencies"
-      - "dev"
+      - "dev-deps"
       - "docker"
     cooldown:
       default-days: 7
@@ -96,7 +91,7 @@ updates:
   - package-ecosystem: "pre-commit" # zizmor: ignore[dependabot-cooldown]
     directory: "/"
     labels:
-      - "dependencies"
+      - "dev-deps"
       - "dev"
     groups:
       pre-commit-minor-and-patch:
